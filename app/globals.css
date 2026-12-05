@@ -247,3 +247,14 @@ tbody tr:hover{background:#fafbf8}
 @media(max-width:900px){.builder-workspace{grid-template-columns:1fr}.builder-layout{min-height:520px}.properties-panel{min-height:220px}.builder-heading{align-items:flex-start;flex-direction:column}.builder-actions{width:100%}}
 @media(max-width:600px){.page-heading h1{font-size:25px}.metric-card{padding:14px}.metric-card>strong{font-size:23px}.builder-heading{padding:15px}.builder-title-row input{max-width:220px;font-size:18px}.builder-actions .btn{flex:1;padding:8px 9px;font-size:9px}.builder-layout{grid-template-columns:1fr}.node-library{border-right:0;border-bottom:1px solid #e2e8df;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.library-title{grid-column:1/-1}.library-group{margin:4px 0}.library-tip{display:none}.flow-canvas{min-height:470px}.flow-canvas .react-flow{min-height:430px}.properties-panel{min-height:0}.builder-toolbar{gap:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Workflow node color is semantic: event / AI / decision / action */
+.workflow-node-icon{width:27px;height:27px;display:grid;place-items:center;border-radius:8px;background:#edf3ec;color:#477d5c}
+.workflow-node-icon.trigger{background:#f8eee7;color:#bd7958}
+.workflow-node-icon.ai{background:#f0edf7;color:#8877b4}
+.workflow-node-icon.condition{background:#f8f1df;color:#a17e3e}
+.workflow-node-icon.action{background:#e8f2e9;color:#548b65}
+.app-shell.dark .workflow-node-icon.trigger{background:#46352d;color:#e1ad8d}
+.app-shell.dark .workflow-node-icon.ai{background:#383044;color:#c6b3df}
+.app-shell.dark .workflow-node-icon.condition{background:#463d27;color:#e1c17c}
+.app-shell.dark .workflow-node-icon.action{background:#2b4030;color:#acd0ad}
