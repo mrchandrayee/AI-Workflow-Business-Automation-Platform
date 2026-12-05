@@ -2,6 +2,7 @@
 node_modules/
 .pnp
 .pnp.js
+# package-lock.json is committed for CI reproducibility
 
 # Build outputs
 .next/
