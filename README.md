@@ -2,10 +2,13 @@
 
 > A premium, production-grade SaaS frontend for AI-powered business workflow automation — built with Next.js 15, React 19, TypeScript, and React Flow.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-brightgreen?logo=vercel)](https://ai-workflow-automation-platform-rosy.vercel.app)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**🔗 Live Demo:** [ai-workflow-automation-platform-rosy.vercel.app](https://ai-workflow-automation-platform-rosy.vercel.app)
 
 ---
 
