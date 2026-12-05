@@ -30,8 +30,8 @@ export default function WorkflowCanvas({nodes,edges,onNodesChange,onEdgesChange,
     <div className="flow-canvas" onDragOver={onDragOver} onDrop={onDrop}>
       <div className="canvas-topline"><span><i/> WORKFLOW CANVAS</span><span>{nodes.length} steps · {edges.length} connections</span></div>
       <ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} onNodesChange={onNodesChange} onEdgesChange={onEdgesChange} onConnect={onConnect} onNodeClick={(_,node)=>onNodeClick(node.id)} fitView fitViewOptions={{padding:0.25}} minZoom={0.25} maxZoom={1.5}>
-        <Background color="#dfe5ef" gap={22} size={1}/><Controls/>
-        <MiniMap nodeColor={node=>{const kind=(node.data as StepData).kind;return kind==='ai'?'#8979ed':kind==='trigger'?'#32a98c':kind==='condition'?'#d99b43':'#6e91d7';}} maskColor="rgba(247,249,252,.75)"/>
+        <Background color="#34445f" gap={24} size={1}/><Controls/>
+        <MiniMap nodeColor={node=>{const kind=(node.data as StepData).kind;return kind==='ai'?'#8979ed':kind==='trigger'?'#32a98c':kind==='condition'?'#d99b43':'#6e91d7';}} maskColor="rgba(8,13,24,.78)"/>
       </ReactFlow>
       <div className="canvas-footnote">Demo mode · Workflow steps are simulated locally</div>
     </div>
